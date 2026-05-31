@@ -1,0 +1,60 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "note": "Translation hops produced by the Claude Code translation skills (EN->FR->HE->EN). Distances are filled in by run_chain.py.",
+  "runs": [
+    {
+      "id": "musketeers",
+      "stages": [
+        {"lang": "en", "role": "original", "text": "One for all and all for one"},
+        {"lang": "fr", "role": "en->fr", "text": "Un pour tous et tous pour un"},
+        {"lang": "he", "role": "fr->he", "text": "אחד למען כולם וכולם למען אחד"},
+        {"lang": "en", "role": "he->en", "text": "One for all and all for one"}
+      ]
+    },
+    {
+      "id": "early-bird",
+      "stages": [
+        {"lang": "en", "role": "original", "text": "The early bird catches the worm"},
+        {"lang": "fr", "role": "en->fr", "text": "L'avenir appartient à ceux qui se lèvent tôt"},
+        {"lang": "he", "role": "fr->he", "text": "העתיד שייך למשכימי קום"},
+        {"lang": "en", "role": "he->en", "text": "The future belongs to early risers"}
+      ]
+    },
+    {
+      "id": "spirit-flesh",
+      "stages": [
+        {"lang": "en", "role": "original", "text": "The spirit is willing but the flesh is weak"},
+        {"lang": "fr", "role": "en->fr", "text": "L'esprit est ardent mais la chair est faible"},
+        {"lang": "he", "role": "fr->he", "text": "הרוח חפצה אך הבשר חלש"},
+        {"lang": "en", "role": "he->en", "text": "The spirit desires but the flesh is weak"}
+      ]
+    },
+    {
+      "id": "time-arrow",
+      "stages": [
+        {"lang": "en", "role": "original", "text": "Time flies like an arrow"},
+        {"lang": "fr", "role": "en->fr", "text": "Le temps file comme une flèche"},
+        {"lang": "he", "role": "fr->he", "text": "הזמן חולף כמו חץ"},
+        {"lang": "en", "role": "he->en", "text": "Time passes like an arrow"}
+      ]
+    },
+    {
+      "id": "meeting",
+      "stages": [
+        {"lang": "en", "role": "original", "text": "The meeting is scheduled for three o'clock tomorrow afternoon"},
+        {"lang": "fr", "role": "en->fr", "text": "La réunion est prévue pour trois heures demain après-midi"},
+        {"lang": "he", "role": "fr->he", "text": "הפגישה קבועה לשעה שלוש מחר אחר הצהריים"},
+        {"lang": "en", "role": "he->en", "text": "The meeting is set for three o'clock tomorrow afternoon"}
+      ]
+    },
+    {
+      "id": "break-a-leg",
+      "stages": [
+        {"lang": "en", "role": "original", "text": "Break a leg"},
+        {"lang": "fr", "role": "en->fr", "text": "Merde !"},
+        {"lang": "he", "role": "fr->he", "text": "בהצלחה!"},
+        {"lang": "en", "role": "he->en", "text": "Good luck!"}
+      ]
+    }
+  ]
+}

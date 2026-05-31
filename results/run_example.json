@@ -1,0 +1,252 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "summary": {
+    "runs_count": 6,
+    "mean_round_trip_distance": 0.29262,
+    "mean_round_trip_quality": "moderate",
+    "best": "musketeers",
+    "worst": "early-bird"
+  },
+  "runs": [
+    {
+      "id": "musketeers",
+      "round_trip_distance": 0.0,
+      "round_trip_similarity": 1.0,
+      "round_trip_quality": "excellent",
+      "stages": [
+        {
+          "step": 0,
+          "lang": "en",
+          "role": "original",
+          "text": "One for all and all for one",
+          "distance_from_original": 0.0,
+          "quality": "excellent"
+        },
+        {
+          "step": 1,
+          "lang": "fr",
+          "role": "en->fr",
+          "text": "Un pour tous et tous pour un",
+          "distance_from_original": 0.028481,
+          "quality": "excellent"
+        },
+        {
+          "step": 2,
+          "lang": "he",
+          "role": "fr->he",
+          "text": "אחד למען כולם וכולם למען אחד",
+          "distance_from_original": 0.044104,
+          "quality": "excellent"
+        },
+        {
+          "step": 3,
+          "lang": "en",
+          "role": "he->en",
+          "text": "One for all and all for one",
+          "distance_from_original": 0.0,
+          "quality": "excellent"
+        }
+      ]
+    },
+    {
+      "id": "early-bird",
+      "round_trip_distance": 0.817732,
+      "round_trip_similarity": 0.182268,
+      "round_trip_quality": "high",
+      "stages": [
+        {
+          "step": 0,
+          "lang": "en",
+          "role": "original",
+          "text": "The early bird catches the worm",
+          "distance_from_original": 0.0,
+          "quality": "excellent"
+        },
+        {
+          "step": 1,
+          "lang": "fr",
+          "role": "en->fr",
+          "text": "L'avenir appartient à ceux qui se lèvent tôt",
+          "distance_from_original": 0.800295,
+          "quality": "high"
+        },
+        {
+          "step": 2,
+          "lang": "he",
+          "role": "fr->he",
+          "text": "העתיד שייך למשכימי קום",
+          "distance_from_original": 0.875904,
+          "quality": "high"
+        },
+        {
+          "step": 3,
+          "lang": "en",
+          "role": "he->en",
+          "text": "The future belongs to early risers",
+          "distance_from_original": 0.817732,
+          "quality": "high"
+        }
+      ]
+    },
+    {
+      "id": "spirit-flesh",
+      "round_trip_distance": 0.056908,
+      "round_trip_similarity": 0.943092,
+      "round_trip_quality": "excellent",
+      "stages": [
+        {
+          "step": 0,
+          "lang": "en",
+          "role": "original",
+          "text": "The spirit is willing but the flesh is weak",
+          "distance_from_original": 0.0,
+          "quality": "excellent"
+        },
+        {
+          "step": 1,
+          "lang": "fr",
+          "role": "en->fr",
+          "text": "L'esprit est ardent mais la chair est faible",
+          "distance_from_original": 0.267419,
+          "quality": "moderate"
+        },
+        {
+          "step": 2,
+          "lang": "he",
+          "role": "fr->he",
+          "text": "הרוח חפצה אך הבשר חלש",
+          "distance_from_original": 0.159162,
+          "quality": "good"
+        },
+        {
+          "step": 3,
+          "lang": "en",
+          "role": "he->en",
+          "text": "The spirit desires but the flesh is weak",
+          "distance_from_original": 0.056908,
+          "quality": "excellent"
+        }
+      ]
+    },
+    {
+      "id": "time-arrow",
+      "round_trip_distance": 0.060098,
+      "round_trip_similarity": 0.939902,
+      "round_trip_quality": "excellent",
+      "stages": [
+        {
+          "step": 0,
+          "lang": "en",
+          "role": "original",
+          "text": "Time flies like an arrow",
+          "distance_from_original": 0.0,
+          "quality": "excellent"
+        },
+        {
+          "step": 1,
+          "lang": "fr",
+          "role": "en->fr",
+          "text": "Le temps file comme une flèche",
+          "distance_from_original": 0.076708,
+          "quality": "excellent"
+        },
+        {
+          "step": 2,
+          "lang": "he",
+          "role": "fr->he",
+          "text": "הזמן חולף כמו חץ",
+          "distance_from_original": 0.095938,
+          "quality": "excellent"
+        },
+        {
+          "step": 3,
+          "lang": "en",
+          "role": "he->en",
+          "text": "Time passes like an arrow",
+          "distance_from_original": 0.060098,
+          "quality": "excellent"
+        }
+      ]
+    },
+    {
+      "id": "meeting",
+      "round_trip_distance": 0.010688,
+      "round_trip_similarity": 0.989312,
+      "round_trip_quality": "excellent",
+      "stages": [
+        {
+          "step": 0,
+          "lang": "en",
+          "role": "original",
+          "text": "The meeting is scheduled for three o'clock tomorrow afternoon",
+          "distance_from_original": -0.0,
+          "quality": "excellent"
+        },
+        {
+          "step": 1,
+          "lang": "fr",
+          "role": "en->fr",
+          "text": "La réunion est prévue pour trois heures demain après-midi",
+          "distance_from_original": 0.031736,
+          "quality": "excellent"
+        },
+        {
+          "step": 2,
+          "lang": "he",
+          "role": "fr->he",
+          "text": "הפגישה קבועה לשעה שלוש מחר אחר הצהריים",
+          "distance_from_original": 0.108905,
+          "quality": "good"
+        },
+        {
+          "step": 3,
+          "lang": "en",
+          "role": "he->en",
+          "text": "The meeting is set for three o'clock tomorrow afternoon",
+          "distance_from_original": 0.010688,
+          "quality": "excellent"
+        }
+      ]
+    },
+    {
+      "id": "break-a-leg",
+      "round_trip_distance": 0.810296,
+      "round_trip_similarity": 0.189704,
+      "round_trip_quality": "high",
+      "stages": [
+        {
+          "step": 0,
+          "lang": "en",
+          "role": "original",
+          "text": "Break a leg",
+          "distance_from_original": -0.0,
+          "quality": "excellent"
+        },
+        {
+          "step": 1,
+          "lang": "fr",
+          "role": "en->fr",
+          "text": "Merde !",
+          "distance_from_original": 0.675338,
+          "quality": "high"
+        },
+        {
+          "step": 2,
+          "lang": "he",
+          "role": "fr->he",
+          "text": "בהצלחה!",
+          "distance_from_original": 0.773785,
+          "quality": "high"
+        },
+        {
+          "step": 3,
+          "lang": "en",
+          "role": "he->en",
+          "text": "Good luck!",
+          "distance_from_original": 0.810296,
+          "quality": "high"
+        }
+      ]
+    }
+  ]
+}

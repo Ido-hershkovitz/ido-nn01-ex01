@@ -1,0 +1,5 @@
+# Multi-agent broken-telephone translation chain — runtime dependencies.
+# The vector-distance tool (Tool 4) needs a sentence-embedding model.
+sentence-transformers>=2.2.0
+torch>=1.13
+numpy>=1.21

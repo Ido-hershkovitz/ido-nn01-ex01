@@ -1,0 +1,10 @@
+# Input English sentences for the broken-telephone chain.
+# One sentence per line. Lines starting with '#' and blank lines are ignored.
+# Chosen to span the difficulty range: literal proverbs, idioms that do not
+# translate word-for-word, an ambiguous line, and a plain factual sentence.
+One for all and all for one
+The early bird catches the worm
+The spirit is willing but the flesh is weak
+Time flies like an arrow
+The meeting is scheduled for three o'clock tomorrow afternoon
+Break a leg
