@@ -1,6 +1,6 @@
 # TODO — Task checklist
 
-Status of every task for assignment **ex01**, group **ido-nn01**.
+Status of every task for assignment **ex02**, group **ido-nn01**.
 
 ## Build
 - [x] Create repository skeleton (`.claude/skills`, `.claude/agents`, `src`, `docs`, `data`, `results`).
@@ -27,9 +27,9 @@ Status of every task for assignment **ex01**, group **ido-nn01**.
 - [x] Root `README.md` — detailed report covering all four levels + results.
 
 ## Submission (manual, by the student)
-- [ ] Push the repo to the public GitHub `Ido-hershkovitz/ido-nn01-ex01`.
-- [ ] Confirm the GitHub link is publicly reachable.
-- [ ] Fill the Word template and export `ido-nn01-ex01.pdf` (no extra text).
+- [x] Push the repo to the public GitHub `Ido-hershkovitz/ido-nn01-ex02`.
+- [x] Confirm the GitHub link is publicly reachable.
+- [x] Fill the Word template and export `ido-nn01-ex02.pdf` (no extra text).
 - [ ] Submit the PDF in Moodle (each group member submits individually, same link).
 
 ## Possible future extensions (not required)

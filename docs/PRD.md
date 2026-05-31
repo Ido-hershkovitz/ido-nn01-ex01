@@ -1,6 +1,6 @@
 # PRD — Multi-Agent "Broken Telephone" Translation Chain
 
-> Product Requirements Document for assignment **ex01**, group **ido-nn01**,
+> Product Requirements Document for assignment **ex02**, group **ido-nn01**,
 > course *Advanced AI Systems: Intro to LLMs, Agents and Multi-Agent* (Bar-Ilan,
 > Dr. Yoram Segal). Derived from the Lecture 05 summary (`L05-Agent-infrasr`,
 > section 11) and the course's standard submission rules.
@@ -81,4 +81,4 @@ Build a multi-agent system that:
 - Public GitHub repo with `PRD.md`, `PLAN.md`, `TODO.md` (under `docs/`) and a
   detailed `README.md` report at the root.
 - Working code: the skills, the orchestrator, and the Python distance tool.
-- A submission PDF (`ido-nn01-ex01.pdf`) built from the provided Word template.
+- A submission PDF (`ido-nn01-ex02.pdf`) built from the provided Word template.

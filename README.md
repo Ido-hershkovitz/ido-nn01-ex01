@@ -2,7 +2,7 @@
 
 **Course:** Advanced AI Systems — Intro to LLMs, Agents and Multi-Agent
 (Bar-Ilan University, Dr. Yoram Segal)
-**Assignment:** ex01 · **Group code:** `ido-nn01`
+**Assignment:** ex02 · **Group code:** `ido-nn01`
 **Self-score recommendation:** 80–89
 
 This repository is the full submission for the Lecture-05 home exercise (§11):
@@ -146,7 +146,7 @@ Most distorted: `early-bird`. Full per-stage drift is in
 
 ## 6. Repository layout
 ```
-ido-nn01-ex01/
+ido-nn01-ex02/
 ├── README.md                     # this report (the main deliverable)
 ├── requirements.txt
 ├── docs/
@@ -186,6 +186,6 @@ ido-nn01-ex01/
 ## 8. Submission notes
 - Public GitHub repository (shared with the course); the link is also placed in
   the submission PDF.
-- The PDF (`ido-nn01-ex01.pdf`) is produced **only** from the provided Word
+- The PDF (`ido-nn01-ex02.pdf`) is produced **only** from the provided Word
   template — no fields moved, no extra text added, as required.
 - Each group member submits the same GitHub link individually in Moodle.

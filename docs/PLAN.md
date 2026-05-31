@@ -1,7 +1,7 @@
 # PLAN — Implementation plan
 
 > How the PRD is turned into the repository. Group **ido-nn01**, exercise
-> **ex01**.
+> **ex02**.
 
 ## 1. Architecture overview
 The system mirrors the agent anatomy from Lecture 05 §4:
